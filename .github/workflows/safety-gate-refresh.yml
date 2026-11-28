@@ -32,7 +32,7 @@ jobs:
         run: npm run release:check
 
       - name: Upload refresh artifacts
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v6
         with:
           name: safety-gate-refresh-${{ github.run_id }}
           if-no-files-found: error
@@ -41,7 +41,7 @@ jobs:
             dist/
 
       - name: Open refresh pull request
-        uses: peter-evans/create-pull-request@v7
+        uses: peter-evans/create-pull-request@v8
         with:
           token: ${{ secrets.GITHUB_TOKEN }}
           commit-message: 'chore(data): refresh Safety Gate snapshot'
