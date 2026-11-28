@@ -1,6 +1,6 @@
 # GitHub 接入 Runbook
 
-当前状态：本地 `main` 已同步到 `origin/main`。GitHub CI 已完成成功运行（包含 `npm run release:check`）；`Refresh Safety Gate snapshot` 已手动运行成功，artifact 已验收，[刷新 PR #1](https://github.com/xuzhujie/CRA-enforcement-tracker/pull/1) 已在 PR CI 通过后以 squash 方式合并，合并后的 `main` CI 也已成功。GitHub CLI 的本地 token 仍失效，但浏览器维护人登录态已足够完成手动运行和合并。
+当前状态：本地 `main` 已同步到 `origin/main`。GitHub CI 已完成成功运行（包含 `npm run release:check`）；`Refresh Safety Gate snapshot` 的定时 run #5 和手动 run #6 均成功，artifact 已验收，[刷新 PR #1](https://github.com/xuzhujie/CRA-enforcement-tracker/pull/1) 与[刷新 PR #2](https://github.com/xuzhujie/CRA-enforcement-tracker/pull/2) 均已在 PR CI 通过后以 squash 方式合并，PR #2 合并后的 `main` CI #14 也已成功。GitHub CLI 的本地 token 仍失效，但浏览器维护人登录态已足够完成手动运行和合并。
 
 ## 首次接入
 
